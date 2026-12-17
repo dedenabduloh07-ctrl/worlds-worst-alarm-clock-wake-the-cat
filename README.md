@@ -1,9 +1,13 @@
 # World's Worst Alarm Clock: Wake the Cat
 
-A tiny, cracked, sweating alarm clock blowing a trumpet with everything it has, while the enormous orange cat it must wake sleeps on in total bliss, paw draped over the clock, snot bubble rising.
+A tiny, cracked, sweating alarm clock blowing a trumpet with
+everything it has — bells ringing, veins popping — while the
+enormous orange cat it must wake sleeps on in total bliss, paw
+draped over the clock, snot bubble rising. No text; the size
+contrast is the whole joke.
 
-A make.fun bounty entry. `main.py` (Python standard library only) writes
-the entry to `/output/entry.png`.
+A make.fun bounty entry. `main.py` (Python standard library only)
+writes the entry to `/output/entry.png`.
 
 Bounty: https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
 
